@@ -2,9 +2,9 @@
 
 # Ubong Ntekim
 
-**Full-stack engineer shipping Web3 + AI agents** · building across Stellar, Flare, Casper, and EVM ecosystems
+**Data engineer & full-stack builder shipping Web3 + AI agents** · building across Stellar, Flare, Casper, and EVM ecosystems
 
-Ex-data engineer (IBM certified). Open to collaboration from Abuja, Nigeria 🇳🇬
+Data engineer (IBM certified). Open to collaboration from Abuja, Nigeria 🇳🇬
 
 [![X (Twitter)](https://img.shields.io/badge/X-@ubong_dev-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://x.com/ubong_dev)
 [![Site](https://img.shields.io/badge/Site-ubong--ntekim.vercel.app-000?style=flat-square&logo=vercel&logoColor=white)](https://ubong-ntekim.vercel.app)
@@ -20,7 +20,7 @@ Ex-data engineer (IBM certified). Open to collaboration from Abuja, Nigeria 🇳
 
 **AI Agents** — autonomous agents for observability, data analysis, and on-chain automation. LLM-powered tooling that runs in production (Grafana, ClickHouse, KeeperHub, x402).
 
-**Data Engineering** — PySpark, Databricks, Azure, GCP. Built ETL pipelines and dimensional models before moving into product.
+**Data Engineering** — PySpark, Databricks, Azure, GCP. I build ETL pipelines and dimensional models, and bring that data rigor into the products I ship.
 
 **Full-Stack Applications** — React / Next.js frontends, TypeScript and Python backends, PostgreSQL. End-to-end from contract to dashboard.
 
